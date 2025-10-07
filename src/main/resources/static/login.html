@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Employee Management System</h1>
+
+    <!-- Register Form -->
+    <div class="card" id="register-section">
+        <h2>Register</h2>
+        <input type="text" id="reg-username" placeholder="Username" />
+        <input type="password" id="reg-password" placeholder="Password" />
+        <button onclick="register()">Register</button>
+    </div>
+
+    <!-- Login Form -->
+    <div class="card" id="login-section">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username" />
+        <input type="password" id="password" placeholder="Password" />
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Employees List -->
+    <div class="card" id="employees-section" style="display:none;">
+        <h2>Employees</h2>
+        <button onclick="fetchEmployees()">Load Employees</button>
+        <ul id="employee-list"></ul>
+    </div>
+</div>
+
+<script src="register.js"></script>
+<script src="login.js"></script>
+<script src="employees.js"></script>
+</body>
+</html>
